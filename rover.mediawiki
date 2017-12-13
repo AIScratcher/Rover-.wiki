@@ -1,0 +1,8 @@
+<h1>Der Rover</h1>
+<p>Der Rover verfügt über unterschiedschiedliche Sensoren und Motoren etc.<br>
+Er soll nur 3 Dinge tun:
+<ul>
+<li>Sensoren auswerten </li>
+<li>Daten senden</li>
+<li>Befehle empfangen / ausführen</li>
+</ul>
